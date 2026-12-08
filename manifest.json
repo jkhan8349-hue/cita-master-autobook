@@ -1,0 +1,9 @@
+
+{
+  "name": "CITA MASTER AutoBook",
+  "short_name": "CITA MASTER",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#123c70"
+}
