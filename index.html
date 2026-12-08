@@ -1,43 +1,49 @@
 
 
+
 <!DOCTYPE html>
-
 <html lang="en">
-
 <head>
-
 <meta charset="UTF-8">
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123c70">
+<link rel="manifest" href="./manifest.json">
 <title>CITA MASTER AutoBook</title>
-
+<style>
+body{font-family:Arial,sans-serif;background:#f1f5fa;padding:20px;color:#17243a}
+main{max-width:550px;margin:auto;background:white;padding:22px;border-radius:14px}
+h1{color:#123c70}
+.person{background:#edf3fa;padding:14px;margin:12px 0;border-radius:8px}
+a{display:inline-block;background:#123c70;color:white;padding:12px;border-radius:8px;text-decoration:none}
+</style>
 </head>
-
 <body>
-
+<main>
 <h1>CITA MASTER AutoBook</h1>
-
 <p>Madrid, Spain — TIE Appointment Assistant</p>
-
 <h2>Applicant Profiles</h2>
-
+<div class="person">
 <h3>Woahidur Rahman</h3>
-
 <p>Procedure: TOMA DE HUELLA</p>
-
 <p>Status: Approval granted</p>
-
+</div>
+<div class="person">
 <h3>Jabed</h3>
-
 <p>Procedure: TOMA DE HUELLA</p>
-
 <p>Status: Applicant profile</p>
-
+</div>
 <h2>Official Appointment Portal</h2>
-
-<a href="https://sede.administracionespublicas.gob.es/pagina/index/directorio/icpplus">Open Government Portal</a>
-
+<a href="https://sede.administracionespublicas.gob.es/pagina/index/directorio/icpplus" target="_blank" rel="noopener">Open Government Portal</a>
+<p>Check appointment availability on the official website and confirm bookings yourself.</p>
+</main>
+<script>
+if ("serviceWorker" in navigator) {
+window.addEventListener("load", () => {
+navigator.serviceWorker.register("./sw.js");
+});
+}
+</script>
 </body>
-
 </html>
+
+কপি হয়ে গেলে আমাকে শুধু বলবেন “কপি হয়েছে”। তারপর Paste করার ধাপ বলব।
